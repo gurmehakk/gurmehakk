@@ -7,6 +7,7 @@
   <a href="https://leetcode.com/u/gurmehak20298/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
   <a href="mailto:gmkaur2013@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
+<p align="center">🌐 <b>Portfolio:</b> <a href="https://gurmehakk.github.io">gurmehakk.github.io</a></p>
 
 I build **reliable backend systems** and **production AI**.
 
