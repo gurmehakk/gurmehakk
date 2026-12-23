@@ -55,6 +55,6 @@ I build **reliable backend systems** and **production AI**.
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gurmehakk/gurmehakk/output/snake-dark.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/gurmehakk/gurmehakk/output/snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gurmehakk/gurmehakk/output/snake-dark.svg?v=2"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/gurmehakk/gurmehakk/output/snake.svg?v=2"/>
 </picture>
